@@ -164,25 +164,25 @@ Operating Environment for Tour Faster is listed below:
 # Chapter 3
 ## Requirements
 ### 3.1 Functional Requirements
-1. As a New User,
-want to register with all the information needed so that, the system can create my account and remember me
+1. **As a New User**,
+want to register with all the information needed **so that**, the system can create my account and remember me
 and my data.
 #### Confirmation
-• User will put his Full Name, Email ID, Password.
-• User has to create a password and reconfirm it.
-• If two passwords are different then it will show an error text to the user.
-• If any of the text fields left blank then it will show an error.
-• User will be asked to enter an email and if there is an already existing email registered in database.
-2. As a User,
-want to log in with my username and password so that, I can get access into the system.
-Confirmation
-• Users will get access to the features that their account allow them.
-• If the user doesn’t have an account yet then he has to register first.
-• If the user enters a wrong username or password then they will get an error text.
-• If the user enters a wrong password, then the log-in page will appear again with the filled username
+* User will put his Full Name, Email ID, Password.
+* User has to create a password and reconfirm it.
+* If two passwords are different then it will show an error text to the user.
+* If any of the text fields left blank then it will show an error.
+* User will be asked to enter an email and if there is an already existing email registered in database.
+2. **As a User**,
+want to log in with my username and password **so that**, I can get access into the system.
+#### Confirmation
+* Users will get access to the features that their account allow them.
+* If the user doesn’t have an account yet then he has to register first.
+* If the user enters a wrong username or password then they will get an error text.
+* If the user enters a wrong password, then the log-in page will appear again with the filled username
 and password text field.
-• If the user forgets his password, then he has to click the "Forgot Password?" option to recover that.
-• System will note down the Signup date.
+* If the user forgets his password, then he has to click the "Forgot Password?" option to recover that.
+* System will note down the Signup date.
 3. As a user,
 I would like to get a Tours So that, I see the top rated tours and top regular tours. It will show all information
 about the tour.
@@ -244,22 +244,28 @@ about update.
 Confirmation
 • Tourism authority will update their available packages and hotel list.
 • Tourism authority will update their prices & travelling spot.
-• Tourism authority will have all the records of travellers & their stuff.
-3.2 Non Functional Requirements
-Performance Requirements:
-• This system should work very fast and it must have better design to get better performance at peak time.
-• Response to any kind of interaction must take no longer than 3 seconds to appear on the screen.
-Security Requirements:
-• System must have secure database.
-• Only Normal user will read or wirte information but only the admin will have power to modify information.
-System Availability:
-• The system should be available at all time 24/7 hours a day without any interruption.
-Error Handling:
-• The operating system must handle expected or unexpected errors in such a way as to avoid loss of information
+• Tourism authority will have all the records of travelers & their stuff.
+
+
+### 3.2 Non Functional Requirements
+**Performance Requirements:**<br>
+* This system should work very fast and it must have better design to get better performance at peak time.
+* Response to any kind of interaction must take no longer than 3 seconds to appear on the screen.
+
+**Security Requirements:**
+* System must have secure database.
+* Only Normal user will read or write information but only the admin will have power to modify information.
+
+**System Availability:**
+* The system should be available at all time 24/7 hours a day without any interruption.
+
+
+**Error Handling:**
+* The operating system must handle expected or unexpected errors in such a way as to avoid loss of information
 and long down time period.
 Safety Requirements
-• Our system must ensure the data security as it contains the customer's personal information.
-• The system model must not be harmful for the users
+* Our system must ensure the data security as it contains the customer's personal information.
+* The system model must not be harmful for the users
 
 
 
