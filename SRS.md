@@ -17,13 +17,14 @@ Section - 06 <br>
 6th March, 2022</b><br>
 
 
-| Syntax | Description |
-| ----------- | ----------- |
-| Header | Title |
+# Revision History 
+
+| Revision | Date | Author(s) | Description |
+| ----------- | ----------- | ----------- | ----------- | 
+| 1.0 |  |
 | Paragraph | Text |
 
 
-# Revision History 
 Revision Date Author(s) Description 
 1.0    
 2.0    
