@@ -14,7 +14,8 @@ Actions
 * Research at least two coding standards.
 * Came up with at least one documentation tool ( two it possible)
 
-Action	Allocated team member(s)	deadline
-Research About Coding Standards	MN, FH, TJ, SM	13/03/2022
-Documentation Tools		13/03/2022
+| Action | Allocated team member(s)| Deadline |
+| ----- | ----- | ----- |
+|Research About Coding Standards| TJ, SM | 13/03/2022 |
+|Documentation Tools|MN, FH|		13/03/2022|
 
