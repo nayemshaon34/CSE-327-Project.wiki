@@ -15,6 +15,6 @@ Actions
 * Came up with at least one documentation tool ( two it possible)
 
 | Action | Allocated team member(s)| Deadline |
-| ----- |:-----: | ----- |
+| :-----: |:-----: | :-----: |
 | Research Coding Standards | TJ, SM | 13/03/2022 |
 | Documentation Tools |MN, FH| 13/03/2022|
