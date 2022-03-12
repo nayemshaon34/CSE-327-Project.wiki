@@ -1,8 +1,8 @@
 
 **Date/Location:** 12-03-2022, Google Meet.<br>
-**Attendees:** [Md Nayem Al Kashem (MN), Tamanna Jahan Tonny (TJ), Farzana Haque(FH), Sadman Mahmud Shipu (SM)].<br>
-**Start Time:** [9.52pm!]<br>
-**End Time:** 11.07pm<br>
+**Attendees:** Md Nayem Al Kashem (MN), Tamanna Jahan Tonny (TJ), Farzana Haque(FH), Sadman Mahmud Shipu (SM).<br>
+**Start Time:** 9:52pm<br>
+**End Time:** 11:07pm<br>
 
 Decisions
 =========
