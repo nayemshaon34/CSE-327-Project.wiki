@@ -24,15 +24,10 @@ Section - 06 <br>
 | 1.0 | 03.13.2022 | MD Nayem AL Kashem | | |
 
 
-Revision Date Author(s) Description 
-1.0    
-2.0    
-3.0    
-4.0    
 
 
 
-2
+
 Chapter 1
 Introduction
 In this monotonous and fast-growing life, we all are leading busy lives. Being robots basically, we all are human and
@@ -59,10 +54,12 @@ different places to give a tour with all information like costs, where to stay a
 They can easily find a good deal for a weekend with no hassle. They can also review the trip so there will be public
 availability so the chances for good service are top-notch. They can make groups of people to join with them. So, our
 motto can be said like "life should be adventurous".
-1.2 Intended Audience
-• Developers
-• Project Testers
-• Marketing Department
+
+### 1.2 Intended Audience
+* Developers
+* Project Testers
+* Marketing Department
+
 1.3 Intended Use
 • Developers:
 Developers can use this SRS to easily understand what’s the project about, which part they should focus
@@ -138,7 +135,9 @@ Sometimes solo travelers who want groups for the long tour here can easily form 
 plan with other groups. Best consultancy availability, in about us they can get various social links by which they easily
 contact with the owner and can view location and videos on social media. basically in a whole of details information.
 Viewers of the website can view the current prices, information, articles, and other contents of the website.
-2.3 Operating Environment
+
+
+### 2.3 Operating Environment
 Operating Environment for Tour Faster is listed below:
 • Operating System: Any Operating System (Windows, Mac, Linux, etc) which supports browsing.
 • Database: Mongo DB.
@@ -147,8 +146,8 @@ Operating Environment for Tour Faster is listed below:
 
 
 
-6
-2.4 Constraints
+
+### 2.4 Constraints
 • JavaScript has been used as the Programming Language to Develop this website.
 • The developed system must be compatible with the client's operating system, which is Windows.
 • The website has to be completed and deployed within 2 months.
@@ -161,14 +160,14 @@ Operating Environment for Tour Faster is listed below:
 
 
 
-7
-Chapter 3
-Requirements
-3.1 Functional Requirements
+
+# Chapter 3
+## Requirements
+### 3.1 Functional Requirements
 1. As a New User,
 want to register with all the information needed so that, the system can create my account and remember me
 and my data.
-Confirmation
+#### Confirmation
 • User will put his Full Name, Email ID, Password.
 • User has to create a password and reconfirm it.
 • If two passwords are different then it will show an error text to the user.
