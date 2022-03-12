@@ -139,18 +139,18 @@ Viewers of the website can view the current prices, information, articles, and o
 
 ### 2.3 Operating Environment
 Operating Environment for Tour Faster is listed below:
-• Operating System: Any Operating System (Windows, Mac, Linux, etc) which supports browsing.
-• Database: Mongo DB.
-• Front-End Interface: HTML, CSS3, Bootstrap 5, React.
-• Back-End Platform: JavaScript, Node JS, Express Js, Heroku
+* Operating System: Any Operating System (Windows, Mac, Linux, etc) which supports browsing.
+* Database: Mongo DB.
+* Front-End Interface: HTML, CSS3, Bootstrap 5, React.
+* Back-End Platform: JavaScript, Node JS, Express Js, Heroku
 
 
 
 
 ### 2.4 Constraints
-• JavaScript has been used as the Programming Language to Develop this website.
-• The developed system must be compatible with the client's operating system, which is Windows.
-• The website has to be completed and deployed within 2 months.
+* JavaScript has been used as the Programming Language to Develop this website.
+* The developed system must be compatible with the client's operating system, which is Windows.
+* The website has to be completed and deployed within 2 months.
 2.5 Assumptions
 • Users can read and write either English.
 • Users have devices that support internet service.
