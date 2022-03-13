@@ -118,12 +118,13 @@ information about the tour.
 ### 2.1 User Classes and Characteristics
 This management system application will provide a very useful and necessary services to the user for information related
 to the tour.
-• User can be anyone.
-• User can be a service provider.
-• User can be emergency help service provider.
-• User should understand English.
-• User can be anyone interested in viewing the contents of the website
-2.2 User Needs
+* User can be anyone.
+* User can be a service provider.
+* User can be emergency help service provider.
+* User should understand English.
+* User can be anyone interested in viewing the contents of the website
+
+##2.2 User Needs
 Here people can find make a budget-friendly tour, basically according to their choices they can make plans. Abroad
 tour lovers can use this application comfortably because sometimes they can't make a tour plan abroad due to lack of
 information, there they can use it smoothly for making their best tour plan.
@@ -179,31 +180,26 @@ want to log in with my username and password **so that**, I can get access into 
 and password text field.
 * If the user forgets his password, then he has to click the "Forgot Password?" option to recover that.
 * System will note down the Signup date.
-3. As a user,
+3. ** As a user**,
 I would like to get a Tours So that, I see the top rated tours and top regular tours. It will show all information
 about the tour.
-Confirmation
-• User will see the top rated tours and top regular tours. It will show all information about the tour.
-• Users will able to book tours.
-• To book a tour, users need to register with their name, mail, address, city and phone number.
-• User needs to select the available tour place.
-4. As a user,
+#### Confirmation
+* User will see the top rated tours and top regular tours. It will show all information about the tour.
+* Users will able to book tours.
+* To book a tour, users need to register with their name, mail, address, city and phone number.
+* User needs to select the available tour place.
+4.** As a user**,
 I would like to get an Add New Services. With the add new service we will be able to add new tour places.
-
-
-
-
-8
-Confirmation
-• Service Provider add a new tour service.
-• Service Provider will add tour name, total cost, short description, description title, tour description,
+#### Confirmation
+* Service Provider add a new tour service.
+* Service Provider will add tour name, total cost, short description, description title, tour description,
 stay time, location, departure time, return time for service.
-• To Service Provider will add what will be included in the tour and what will not be included.
-• If Service Provider will add some thumbnail image, cover image, gallery images of each place to
+* To Service Provider will add what will be included in the tour and what will not be included.
+* If Service Provider will add some thumbnail image, cover image, gallery images of each place to
 increase user attraction.
-5. As a user,
+5.** As a user**,
 can book his desire package and see the details of that package. so that user can book the package cautiously.
-Confirmation
+#### Confirmation
 • Users can see their desired products with proper details.
 • Users will be able to observe the departure time, return time.
 • Users will be able to see the information of the offered packages and the included offers.
