@@ -17,7 +17,7 @@ Examples:
 TOTAL
 
 
-**Method name:**
+**Method name: **
 Don’t use the same method for multiple purposes. 
 Example:
 1-
@@ -28,26 +28,27 @@ System.out.print(“Payemt”)
 def Bookings():
 System.out.print(“Booking rooms”)
 
-**Package and Module Names:**
-Package or Module should contain a maximum of 1-20 lines of code.
+Package and Module Names:
+Package or Module should contain a maximum of 1-20 lines of code.  
 
-
-**Class Name:**
-Class names should normally use the Pascal Casting convention.
-Example:
-Class Total_bill:
-          Bill=100;
-
-
-**Member order:**
-It must be done sequentially. 
-Example:
-Private fields and constants, public constants, public read-only static fields, factory methods. 
-
-
-
-
-**Layout Conventions:**
+## Class Name:  
+Class names should have a capital first letter __UpperCamelCase__.  
+### Example:  
+Class Hotel {
+    static addRoom( room ){
+         Hotel.rooms( room); }  
+## Indentation and Line Breaks:  
+<p>Tabs should be used for indentation.Even if the entire.Even if the entire file
+is contained in a closure, the contents of that function should be indented by one tab:</p>  
+### Example:  
+<p>(function Billing() {
+           //Epressions indented
+           
+            function payBill() {
+           //Expressions indented
+           }
+    }</p>  
+##Layout Conventions:
 •	Always add parentheses after keywords if, else, do, while, for and foreach
 •	Add braces around comparison conditions, but don’t add braces around a singular condition.
 
