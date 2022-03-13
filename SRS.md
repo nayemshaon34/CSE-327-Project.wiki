@@ -126,7 +126,7 @@ to the tour.
 * User should understand English.
 * User can be anyone interested in viewing the contents of the website
 
-##2.2 User Needs
+## 2.2 User Needs
 Here people can find make a budget-friendly tour, basically according to their choices they can make plans. Abroad
 tour lovers can use this application comfortably because sometimes they can't make a tour plan abroad due to lack of
 information, there they can use it smoothly for making their best tour plan.
@@ -151,11 +151,11 @@ Operating Environment for Tour Faster is listed below:
 * The developed system must be compatible with the client's operating system, which is Windows.
 * The website has to be completed and deployed within 2 months.
 ### 2.5 Assumptions
-• Users can read and write either English.
-• Users have devices that support internet service.
-• Users can browse tourist spots.
-• Users have a good internet connection.
-• Users are familiar with web browsing and can interact with the website
+* Users can read and write either English.
+* Users have devices that support internet service.
+* Users can browse tourist spots.
+* Users have a good internet connection.
+* Users are familiar with web browsing and can interact with the website
 
 
 
