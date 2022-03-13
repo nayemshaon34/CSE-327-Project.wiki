@@ -200,14 +200,14 @@ stay time, location, departure time, return time for service.
 * To Service Provider will add what will be included in the tour and what will not be included.
 * If Service Provider will add some thumbnail image, cover image, gallery images of each place to
 increase user attraction.
-5.**As a user**,
-can book his desire package and see the details of that package. so that user can book the package cautiously.
+5. **As a user**,
+can book his desired package and see the details of that package. so that user can book the package cautiously.
 #### Confirmation
-• Users can see their desired products with proper details.
-• Users will be able to observe the departure time, return time.
-• Users will be able to see the information of the offered packages and the included offers.
-• Users can view the photos of the specific tourist spot in a gallery section where he/she ought to visit.
-• To book a package, Users will have to write their Full Name, Address, City, Phone Number.
+* Users can see their desired products with proper details.
+* Users will be able to observe the departure time, return time.
+* Users will be able to see the information of the offered packages and the included offers.
+* Users can view the photos of the specific tourist spot in a gallery section where he/she ought to visit.
+* To book a package, Users will have to write their Full Name, Address, City, Phone Number.
 6. As a user
 In my order sections, User can manage their orders. They can modify their bookings without any hassles.
 Confirmation
