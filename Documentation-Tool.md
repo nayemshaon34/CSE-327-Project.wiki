@@ -9,4 +9,7 @@ Link: [Using JSDoc](https://www.youtube.com/watch?v=Nqv6UkTROak)
 
 ### Source Code Documentation Example:<br/>
 #### Source Code:<br/>
-![image](https://user-images.githubusercontent.com/97230931/158073076-f039156b-3849-428c-b6a1-cc2655b38977.png)
+![image](https://user-images.githubusercontent.com/63460855/158074676-eefdd0f2-1f4f-42b0-be4e-6223890ccbca.png)
+
+#### HTML Documentation:
+![image](https://user-images.githubusercontent.com/63460855/158074802-3d583d79-1c33-4409-87bc-b8991af171f6.png)
