@@ -28,7 +28,7 @@ System.out.print(“Payemt”)
 def Bookings():
 System.out.print(“Booking rooms”)
 
-Package and Module Names:
+**Package and Module Names:**
 Package or Module should contain a maximum of 1-20 lines of code.
 
 
