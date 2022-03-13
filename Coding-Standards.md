@@ -5,14 +5,11 @@ Name:Sadman Mahmud Shipu (SM) ; ID:1722313642
 ## Coding Standards: (Java Script)
 Naming Conventions:
 
-**Variable Name:**
-Don’t use the short form of the variable name. Variable name should in lower case. 
-Examples:
-1-
-void addition {
-(number1+number2)}
-2-
-price_of_packages_in_chittagong
+## Variable Name:  
+Always use the same naming convention for all of my code.  
+### Examples:  
+- Variable and function names written as __CamelCase__  
+- Global variables written in __UPPERCASE__
 
 **Constants Name:**
 Constants are usually defined on a module level and written in all capital letters with underscores separating words.
