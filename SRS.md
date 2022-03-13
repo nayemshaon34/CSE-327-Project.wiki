@@ -218,12 +218,13 @@ In my order sections, User can manage their orders. They can modify their bookin
 7. **As a user**,
 I want to know more about the application and its system and want to connect or communicate with consultants
 whenever it is needed.
-###Confirmation
+### Confirmation
 * Users can know for which purposes the system is used.
 * In the contact section users can send messages through email.
 * Users can get connected through social platforms.
 * Users can communicate through the system hotline.
-8. I want to search available packages, hotel, tourist spot & their prices so that, I can get info about these.
+8. **As a user**,
+I want to search available packages, hotel, tourist spot & their prices so that, I can get info about these.
 ### Confirmation
 * User has to put the name of packages, hotel & tourist spot.
 * User can view the details about tourist places.
