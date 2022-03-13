@@ -1,14 +1,10 @@
-## Prepared by-
-Name:Tamanna Jahan Tonny (TJ) ; ID:1721640042  
-Name:Sadman Mahmud Shipu (SM) ; ID:1722313642
-
 ## Coding Standards: (Java Script)
 Naming Conventions:
 
 ## Variable Name:  
 Always use the same naming convention for all of my code.  
 ### Examples:  
-- Variable and function names written as __CamelCase__  
+- Variable and function names written as __camelCase__  
 - Global variables written in __UPPERCASE__
 
 **Constants Name:**
@@ -34,9 +30,11 @@ Package or Module should contain a maximum of 1-20 lines of code.
 ## Class Name:  
 Class names should have a capital first letter __UpperCamelCase__.  
 ### Example:  
+```
 Class Hotel {
     static addRoom( room ){
          Hotel.rooms( room); }  
+```
 ## Indentation and Line Breaks:  
 <p>Tabs should be used for indentation.Even if the entire.Even if the entire file
 is contained in a closure, the contents of that function should be indented by one tab:</p>  
