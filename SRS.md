@@ -170,7 +170,7 @@ and my data.
 * If two passwords are different then it will show an error text to the user.
 * If any of the text fields left blank then it will show an error.
 * User will be asked to enter an email and if there is an already existing email registered in database.
-2. ** As a User**,
+2. **As a User**,
 want to log in with my username and password **so that**, I can get access into the system.
 #### Confirmation
 * Users will get access to the features that their account allow them.
@@ -180,7 +180,7 @@ want to log in with my username and password **so that**, I can get access into 
 and password text field.
 * If the user forgets his password, then he has to click the "Forgot Password?" option to recover that.
 * System will note down the Signup date.
-3. ** As a user**,
+3. **As a user**,
 I would like to get a Tours So that, I see the top rated tours and top regular tours. It will show all information
 about the tour.
 #### Confirmation
@@ -188,7 +188,7 @@ about the tour.
 * Users will able to book tours.
 * To book a tour, users need to register with their name, mail, address, city and phone number.
 * User needs to select the available tour place.
-4.** As a user**,
+4.**As a user**,
 I would like to get an Add New Services. With the add new service we will be able to add new tour places.
 #### Confirmation
 * Service Provider add a new tour service.
@@ -197,7 +197,7 @@ stay time, location, departure time, return time for service.
 * To Service Provider will add what will be included in the tour and what will not be included.
 * If Service Provider will add some thumbnail image, cover image, gallery images of each place to
 increase user attraction.
-5.** As a user**,
+5.**As a user**,
 can book his desire package and see the details of that package. so that user can book the package cautiously.
 #### Confirmation
 • Users can see their desired products with proper details.
