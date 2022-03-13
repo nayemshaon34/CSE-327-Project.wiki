@@ -60,22 +60,17 @@ motto can be said like "life should be adventurous".
 * Project Testers
 * Marketing Department
 
-1.3 Intended Use
-• Developers:
-Developers can use this SRS to easily understand what’s the project about, which part they should focus
+### 1.3 Intended Use
+* Developers:
+Developers can use this SRS to easily understand what’s the project about, which part they should focus more, which part to improve, find if there is any scope to add new features or function for any upgrade.
 
+* Project Testers:
+Testers can use this SRS to test the application as per requirements. This will make the testing more organised as from SRS, testers can easily get the idea where to look and what errors/ bugs hey should be looking for.
 
-
-
-3
-Chapter 1: Introduction
-more, which part to improve, find if there is any scope to add new features or function for any upgrade.
-• Project Testers:
-Testers can use this SRS to test the application as per requirements. This will make the testing more organised as
-from SRS, testers can easily get the idea where to look and what errors/ bugs hey should be looking for.
-• Marketing Department:
+* Marketing Department:
 Marketing department can use this SRS to get an idea about what they are going to promote and what are the
 features of this project and how this features will help the clients or users.
+
 1.4 Product Scope
 Basically this web based application is for Traveller. This application will contain some features and will ease up the
 sufferings of the traveller. Because this will help traveller to get affordable and comfortable journey:
@@ -109,9 +104,9 @@ Chapter 1: Introduction 4
 
 
 
-5
-Chapter 2
-Overall Description
+
+# Chapter 2
+## Overall Description
 We are going to build a web based application that will provide tour management system (tour faster) to the user. We
 will use React, CSS3, HTML5, Bootstrap to create the project. We will add some features to the project. Features are
 React, React Hooks, React Context, Mobile friendly layout (responsive), React Router Stylish, clean, responsive layout,
