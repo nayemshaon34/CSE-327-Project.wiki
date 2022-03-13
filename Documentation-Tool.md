@@ -9,5 +9,4 @@ Link: [Using JSDoc](https://www.youtube.com/watch?v=Nqv6UkTROak)
 
 Source Code Documentation Example:<br/>
 Source Code:<br/>
-![image](https://user-images.githubusercontent.com/97230931/158072600-6a640a57-ccea-42a0-ba38-8a37176612eb.png)
-![image](https://user-images.githubusercontent.com/97230931/158072971-b061ea2c-fb6c-469f-8d4e-9c604dd8e582.png)
+![image](https://user-images.githubusercontent.com/97230931/158073020-0e635b3c-4b2c-4db3-985b-c21249ed3ed1.png)
