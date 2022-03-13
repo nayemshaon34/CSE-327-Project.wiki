@@ -170,7 +170,7 @@ and my data.
 * If two passwords are different then it will show an error text to the user.
 * If any of the text fields left blank then it will show an error.
 * User will be asked to enter an email and if there is an already existing email registered in database.
-2. **As a User**,
+2. ** As a User**,
 want to log in with my username and password **so that**, I can get access into the system.
 #### Confirmation
 * Users will get access to the features that their account allow them.
