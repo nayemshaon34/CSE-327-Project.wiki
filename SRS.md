@@ -208,38 +208,37 @@ can book his desired package and see the details of that package. so that user c
 * Users will be able to see the information of the offered packages and the included offers.
 * Users can view the photos of the specific tourist spot in a gallery section where he/she ought to visit.
 * To book a package, Users will have to write their Full Name, Address, City, Phone Number.
-6. As a user
+6. **As a user**,
 In my order sections, User can manage their orders. They can modify their bookings without any hassles.
-Confirmation
-• Users has access to modify the orders
-• Users can view their bookings.
-• Users can cancel their bookings.
-• Users can again make their new bookings according to their choices.
-7. As a user,
+### Confirmation
+* Users has access to modify the orders
+* Users can view their bookings.
+* Users can cancel their bookings.
+* Users can again make their new bookings according to their choices.
+7. **As a user**,
 I want to know more about the application and its system and want to connect or communicate with consultants
 whenever it is needed.
-Confirmation
-• Users can know for which purposes the system is used.
-• In the contact section users can send messages through email.
-• Users can get connected through social platforms.
-• Users can communicate through the system hotline.
+###Confirmation
+* Users can know for which purposes the system is used.
+* In the contact section users can send messages through email.
+* Users can get connected through social platforms.
+* Users can communicate through the system hotline.
 8. I want to search available packages, hotel, tourist spot & their prices so that, I can get info about these.
-Confirmation
-• User have to put the name of packages, hotel & tourist spot.
-• User can view the details about tourist place.
-• User can book available packages, hotel & tourist spot.
-• Users will be able to see the prices of different offers
+### Confirmation
+* User has to put the name of packages, hotel & tourist spot.
+* User can view the details about tourist places.
+* User can book available packages, hotels & tourist spots.
+* Users will be able to see the prices of different offers.
 
 
 
-9
-9. As a toursim authority,
+9. **As a toursim authority**,
 I want to provide update of packages, hotel list, travelling place so that, travellers can get information
 about update.
-Confirmation
-• Tourism authority will update their available packages and hotel list.
-• Tourism authority will update their prices & travelling spot.
-• Tourism authority will have all the records of travelers & their stuff.
+### Confirmation
+* Tourism authority will update their available packages and hotel list.
+* Tourism authority will update their prices & travelling spot.
+* Tourism authority will have all the records of travelers & their stuff.
 
 
 ### 3.2 Non Functional Requirements
