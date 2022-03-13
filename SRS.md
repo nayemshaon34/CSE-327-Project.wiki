@@ -188,7 +188,8 @@ about the tour.
 * Users will able to book tours.
 * To book a tour, users need to register with their name, mail, address, city and phone number.
 * User needs to select the available tour place.
-4.**As a user**,
+
+4. **As a user**,
 I would like to get an Add New Services. With the add new service we will be able to add new tour places.
 #### Confirmation
 * Service Provider add a new tour service.
