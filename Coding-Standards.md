@@ -35,13 +35,14 @@ Class Hotel {
 <p>Tabs should be used for indentation.Even if the entire.Even if the entire file
 is contained in a closure, the contents of that function should be indented by one tab:</p>  
 ### Example:  
-```(function Billing() {
+```
+(function Billing() {
            //Epressions indented
            
             function payBill() {
            //Expressions indented
            }
-    }
+    }  
 ``` 
 
 
