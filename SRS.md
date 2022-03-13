@@ -94,8 +94,8 @@ controls the database of tourists' information, and gives a variety of travel se
 
 
 
-Chapter 1: Introduction 4
-1.5 Risk Definition
+
+### 1.5 Risk Definition
 1. Too many server request is not controllable for the server.
 2. Too much user at a same time can cause server traffic.
 3. Internet issues can create problem while visiting the website.
@@ -114,7 +114,8 @@ Authentication and Dynamic Route. This project is to maintain some pages. The pa
 Services, Log In, Register, Manage All Orders, My Order and Tours. This platform will have both service recipients
 and service provider. This system will provide some functionality to facilitate the tours information. It will show all the
 information about the tour.
-2.1 User Classes and Characteristics
+
+### 2.1 User Classes and Characteristics
 This management system application will provide a very useful and necessary services to the user for information related
 to the tour.
 • User can be anyone.
