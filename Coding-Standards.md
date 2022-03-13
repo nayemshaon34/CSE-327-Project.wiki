@@ -17,7 +17,7 @@ Examples:
 TOTAL
 
 
-**Method name: **
+**Method name:**
 Don’t use the same method for multiple purposes. 
 Example:
 1-
@@ -32,14 +32,14 @@ Package and Module Names:
 Package or Module should contain a maximum of 1-20 lines of code.
 
 
-**Class Name: **
+**Class Name:**
 Class names should normally use the Pascal Casting convention.
 Example:
 Class Total_bill:
           Bill=100;
 
 
-**Member order: **
+**Member order:**
 It must be done sequentially. 
 Example:
 Private fields and constants, public constants, public read-only static fields, factory methods. 
