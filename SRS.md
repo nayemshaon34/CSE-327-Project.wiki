@@ -23,13 +23,15 @@ Section - 06 <br>
 | ----------- | ----------- | ----------- | ----------- | 
 | 1.0 | 03.13.2022 | MD Nayem AL Kashem | | |
 | 2.0 | 03.13.2022 | Farzana Haque | | |
+| 3.0 | 03.14.2022 | Tamanna Jahan Tonny | | |
+| 4.0 | 03.14.2022 | Sadman Mahmud Shipu | | |
 
 
 
 
 
-Chapter 1
-Introduction
+# Chapter 1  
+### Introduction  
 In this monotonous and fast-growing life, we all are leading busy lives. Being robots basically, we all are human and
 we need fresh air and must attach to nature.
 Dr. Tamara McClintock Greenberg, a San Francisco-based clinical psychologist and author of Psychodynamic
@@ -46,9 +48,9 @@ So, we all can be clear now what a tour can do to our daily life. In our country
 have the opportunity to connect our soul to nature. We can look out of the country also because there are so many places
 full of wonder. But due to a lack of information and ideas, we can't wrap up ourselves to dip into our nature. So by being
 with friends, family or solo we can give a tour to different places of our country. or we can make a group of our people
-who all are interested to sip a natural quick refreshment. So the solution for this we make a tour based application which
+who all are interested to sip a natural quick refreshment. So the solution for this we make a tour-based application which
 name is "Tour faster".
-1.1 Purpose
+### 1.1 Purpose  
 To create a web application "Tour faster" which helps people to find a piece of good tour information. People can find
 different places to give a tour with all information like costs, where to stay and which surroundings should be watched.
 They can easily find a good deal for a weekend with no hassle. They can also review the trip so there will be public
@@ -68,12 +70,12 @@ Developers can use this SRS to easily understand what’s the project about, whi
 Testers can use this SRS to test the application as per requirements. This will make the testing more organised as from SRS, testers can easily get the idea where to look and what errors/ bugs hey should be looking for.
 
 * Marketing Department:
-Marketing department can use this SRS to get an idea about what they are going to promote and what are the
+The marketing department can use this SRS to get an idea about what they are going to promote and what are the
 features of this project and how this features will help the clients or users.
 
-1.4 Product Scope
-Basically this web based application is for Traveller. This application will contain some features and will ease up the
-sufferings of the traveller. Because this will help traveller to get affordable and comfortable journey:
+### 1.4 Product Scope  
+Basically, this web-based application is for travelers. This application will contain some features and will ease up the
+suffering of the traveler. Because this will help travelers to get affordable and comfortable journey:
 • User can book or cancel packages.
 • User can know the price of different packages.
 • User can know the facility of different packages.
@@ -81,15 +83,15 @@ sufferings of the traveller. Because this will help traveller to get affordable 
 • User can search for packages details.
 • Users can get authority’s phone numbers to make calls.
 • Tourism authorities can also use this application to update their information and services.
-Objective of our web application is to:
-• Give online platform to the traveller to book package..
-• Give online service to the traveller to choose the destination from home.
+The objective of our web application is to:
+• Give an online platform to the traveler to book packages...
+• Give online service to the traveler to choose the destination from home.
 Goal:
-• Our Goal is to provide easy access and solution for travellers.
-• We are providing online service so that user can take instant decision about tour.
+• Our Goal is to provide easy access and solution for travelers.
+• We are providing an online service so that users can take an instant decision about tours.
 • This system connects customers and agents directly, provides a feedback mechanism for tourists, maintains and
 controls the database of tourists' information, and gives a variety of travel services.
-• User can take travel tips from online that would save their time
+• User can take travel tips online that would save their time
 
 
 
@@ -148,11 +150,11 @@ Operating Environment for Tour Faster is listed below:
 * JavaScript has been used as the Programming Language to Develop this website.
 * The developed system must be compatible with the client's operating system, which is Windows.
 * The website has to be completed and deployed within 2 months.
-2.5 Assumptions
+### 2.5 Assumptions
 • Users can read and write either English.
 • Users have devices that support internet service.
-• Users can browse for tourist spot.
-• Users have good internet connection.
+• Users can browse tourist spots.
+• Users have a good internet connection.
 • Users are familiar with web browsing and can interact with the website
 
 
