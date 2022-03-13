@@ -274,19 +274,19 @@ Safety Requirements
 
 ## Appendix A
 ## Glossary
-## Passport:  
+### Passport:  
 A passport is an official travel document issued by a government that contains a given person's identity. It
 enables its holder to travel to and from foreign countries and to access consular assistance while overseas. The document
 certifies the personal identity and nationality of its holder. Standard passports contain the full name, photograph, place,
 date of birth, signature, and expiration date of the passport. While passports are typically issued by national governments,
 certain subnational governments are authorized to issue passports to citizens residing within their borders.  
-## NID:  
+### NID:  
 The National Identity Card (NID) is a compulsory identity document issued to every Bangladeshi citizen upon
 turning 18 years of age. The NID is a government-issued photo ID just like the Bangladeshi Driver’s license, which is
 also a biometric, microchip embedded, smart identity card. The NID is required by Bangladeshi citizens for multiple
 essential public services in the country, such as obtaining utility connections, as well as private services, such as opening
 bank accounts.  
-## SRS:  
+### SRS:  
 SRS Stands for Software Requirements Specification. It is a description of a software system to be developed.
 The software requirements specification introduces the Project, gives an overall description of it, and lays out functional
 and non-functional requirements of the Project. It may include a set of use cases that describe user interactions that the
