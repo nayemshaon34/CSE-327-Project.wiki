@@ -226,6 +226,8 @@ whenever it is needed.
 8. **As a user**,
 I want to search available packages, hotel, tourist spot & their prices so that, I can get info about these.
 ### Confirmation
+* Travelers who use the search bar will increase their knowledge about travel.
+* It will give the visitors what they want in a very short time.
 * User has to put the name of packages, hotel & tourist spot.
 * User can view the details about tourist places.
 * User can book available packages, hotels & tourist spots.
