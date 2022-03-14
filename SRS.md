@@ -76,22 +76,22 @@ features of this project and how this features will help the clients or users.
 ### 1.4 Product Scope  
 Basically, this web-based application is for travelers. This application will contain some features and will ease up the
 suffering of the traveler. Because this will help travelers to get affordable and comfortable journey:
-• User can book or cancel packages.
-• User can know the price of different packages.
-• User can know the facility of different packages.
-• User can view and choose the destination.
-• User can search for packages details.
-• Users can get authority’s phone numbers to make calls.
-• Tourism authorities can also use this application to update their information and services.
-The objective of our web application is to:
-• Give an online platform to the traveler to book packages...
-• Give online service to the traveler to choose the destination from home.
-Goal:
-• Our Goal is to provide easy access and solution for travelers.
-• We are providing an online service so that users can take an instant decision about tours.
-• This system connects customers and agents directly, provides a feedback mechanism for tourists, maintains and
+* User can book or cancel packages.
+* User can know the price of different packages.
+* User can know the facility of different packages.
+* User can view and choose the destination.
+* User can search for packages details.
+* Users can get authority’s phone numbers to make calls.
+* Tourism authorities can also use this application to update their information and services.  
+#### The objective of our web application is to:
+* Give an online platform to the traveler to book packages...
+* Give online service to the traveler to choose the destination from home.  
+#### Goal:
+* Our Goal is to provide easy access and solution for travelers.
+* We are providing an online service so that users can take an instant decision about tours.
+* This system connects customers and agents directly, provides a feedback mechanism for tourists, maintains and
 controls the database of tourists' information, and gives a variety of travel services.
-• User can take travel tips online that would save their time
+* User can take travel tips online that would save their time
 
 
 
