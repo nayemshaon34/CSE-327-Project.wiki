@@ -208,8 +208,9 @@ can book his desired package and see the details of that package. so that user c
 * Users will be able to see the information of the offered packages and the included offers.
 * Users can view the photos of the specific tourist spot in a gallery section where he/she ought to visit.
 * To book a package, Users will have to write their Full Name, Address, City, Phone Number.
+
 6. **As a user**,
-In my order sections, User can manage their orders. They can modify their bookings without any hassles.
+In my order sections, Users can manage their orders. They can modify their bookings without any hassles.
 ### Confirmation
 * Users has access to change the orders
 * Users can view their bookings.
@@ -217,7 +218,8 @@ In my order sections, User can manage their orders. They can modify their bookin
 * Users can again make their new bookings according to their choices.
 * Users can search available flights.
 * Users can make multi-city planning.
-* Users can view special offers according to bookings.  
+* Users can view special offers according to bookings. 
+ 
 7. **As a user**,
 I want to know more about the application and its system and want to connect or communicate with consultants
 whenever it is needed.
