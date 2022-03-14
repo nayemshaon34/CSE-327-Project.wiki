@@ -211,10 +211,13 @@ can book his desired package and see the details of that package. so that user c
 6. **As a user**,
 In my order sections, User can manage their orders. They can modify their bookings without any hassles.
 ### Confirmation
-* Users has access to modify the orders
+* Users has access to change the orders
 * Users can view their bookings.
 * Users can cancel their bookings.
 * Users can again make their new bookings according to their choices.
+* Users can search available flights.
+* Users can make multi-city planning.
+* Users can view special offers according to bookings.  
 7. **As a user**,
 I want to know more about the application and its system and want to connect or communicate with consultants
 whenever it is needed.
@@ -223,6 +226,11 @@ whenever it is needed.
 * In the contact section users can send messages through email.
 * Users can get connected through social platforms.
 * Users can communicate through the system hotline.
+* In the news and media section, People can access the global news regarding our services.
+* Users can view the articles related to our services.
+* Users can visit our outlets.
+
+
 8. **As a user**,
 I want to search available packages, hotel, tourist spot & their prices so that, I can get info about these.
 ### Confirmation
@@ -235,12 +243,12 @@ I want to search available packages, hotel, tourist spot & their prices so that,
 
 
 
-9. **As a toursim authority**,
-I want to provide update of packages, hotel list, travelling place so that, travellers can get information
-about update.
+9. **As a tourism authority**,
+I want to provide updates on packages, hotel lists, traveling places so that, travelers can get information
+about updates.
 ### Confirmation
 * Tourism authority will update their available packages and hotel list.
-* Tourism authority will update their prices & travelling spot.
+* Tourism authority will update their prices & traveling spot.
 * Tourism authority will have all the records of travelers & their stuff.
 
 
