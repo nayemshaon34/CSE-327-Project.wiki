@@ -211,7 +211,7 @@ can book his desired package and see the details of that package. so that user c
 
 6. **As a user**,
 In my order sections, Users can manage their orders. They can modify their bookings without any hassles.
-### Confirmation
+#### Confirmation
 * Users has access to change the orders
 * Users can view their bookings.
 * Users can cancel their bookings.
@@ -223,7 +223,7 @@ In my order sections, Users can manage their orders. They can modify their booki
 7. **As a user**,
 I want to know more about the application and its system and want to connect or communicate with consultants
 whenever it is needed.
-### Confirmation
+#### Confirmation
 * Users can know for which purposes the system is used.
 * In the contact section users can send messages through email.
 * Users can get connected through social platforms.
@@ -235,7 +235,7 @@ whenever it is needed.
 
 8. **As a user**,
 I want to search available packages, hotel, tourist spot & their prices so that, I can get info about these.
-### Confirmation
+#### Confirmation
 * Travelers who use the search bar will increase their knowledge about travel.
 * It will give the visitors what they want in a very short time.
 * User has to put the name of packages, hotel & tourist spot.
@@ -248,7 +248,7 @@ I want to search available packages, hotel, tourist spot & their prices so that,
 9. **As a tourism authority**,
 I want to provide updates on packages, hotel lists, traveling places so that, travelers can get information
 about updates.
-### Confirmation
+#### Confirmation
 * Tourism authority will update their available packages and hotel list.
 * Tourism authority will update their prices & traveling spot.
 * Tourism authority will have all the records of travelers & their stuff.
