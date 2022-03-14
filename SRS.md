@@ -250,6 +250,8 @@ about updates.
 * Tourism authority will update their available packages and hotel list.
 * Tourism authority will update their prices & traveling spot.
 * Tourism authority will have all the records of travelers & their stuff.
+* When authority keep the site's content updated, visitors will feel that site is more trustable.
+* Tourism authority have to keep update their website's security.
 
 
 ### 3.2 Non Functional Requirements
