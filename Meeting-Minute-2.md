@@ -1,8 +1,8 @@
-**Date/Location:** 16-03-2022, Google Meet 
+**Date/Location:** 16-03-2022, Google Meet <br>
 **Attendees:** Example: Md Nayem Al Kashem (MN), Tamanna Jahan  
-Tonny (TJ), Farzana Haque (FH), Sadman Mahmud  Shipu (SM). 
-**Start Time:** 10:23 PM 
-**End Time:** 11:09 PM 
+Tonny (TJ), Farzana Haque (FH), Sadman Mahmud  Shipu (SM). <br><br>
+**Start Time:** 10:23 PM <br>
+**End Time:** 11:09 PM <br>
  
 Decisions 
 ========= 
