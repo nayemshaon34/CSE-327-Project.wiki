@@ -1,18 +1,29 @@
-**Date/Location:** 16-03-2022, Google Meet <br>
-**Attendees:** Example: Md Nayem Al Kashem (MN), Tamanna Jahan  
-Tonny (TJ), Farzana Haque (FH), Sadman Mahmud  Shipu (SM). <br><br>
-**Start Time:** 10:23 PM <br>
+ 
+**Date/Location:** 16-03-2022, Google Meet<br>
+**Attendees:** Md  Nayem  Al  Kashem  (MN),  Tamanna  Jahan  Tonny  (TJ), Farzana Haque (FH), Sadman Mahmud Shipu (SM).<br>
+**Start Time:** 10:23 PM<br>
 **End Time:** 11:09 PM <br>
  
 Decisions 
 ========= 
-* Decision about the Use Case Diagram that the team will use in 
-this project. 
-* Decision about the UI (User Interface) which the team will use 
-in the project. 
+*	JavaScript standard format for coding will be used as Coding standard for the project.(sample format is uploaded in slack and GitHub Wiki).
+*	Documentation tool “JSDoc” is selected for the project.
  
 Actions 
 ======= 
-* Each Member will draw his functional part in use case diagram. 
-* Each member should come up with their UI (User Interface) draft. 
+*	Complete use case diagram. 
+*	Complete UI draft for each function.
+ 	
  
+Action	Allocated team member(s)	deadline
+Use Case Diagram	MN,FH,TJ,SM	20/03/2022
+Create a Draft UI Design for “Login” Use Case  	MN	20/03/2022
+Create a Draft UI Design for “Menubar for Normal User and Menubar for Admin” Use Case  	MN	20/03/2022
+Create a Draft UI Design for “Item Confirmation page” Use Case  	MN	20/03/2022
+Create a Draft UI Design for “Add New Service” Use Case  	FH	20/03/2022
+Create a Draft UI Design for “Load Tour packages and Booking System” Use Case  	FH	20/03/2022
+Create a Draft UI Design for “About and Contact” Use Case  	TJ	20/03/2022
+Create a Draft UI Design for “Managing my order” Use Case  	TJ	20/03/2022
+Create a Draft UI Design for “Manage All Order” Use Case  	SM	20/03/2022
+Create a Draft UI Design for “Search Item” Use Case  	SM	20/03/2022
+
