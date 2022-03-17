@@ -1,3 +1,18 @@
 ******UI DESIGN******<br><br>
-Login:
-![Login](https://user-images.githubusercontent.com/63460855/158844811-de6d2ea8-8a14-4d6e-a083-80cbb843016e.jpg)
+### Login:
+![Login](https://user-images.githubusercontent.com/63460855/158844811-de6d2ea8-8a14-4d6e-a083-80cbb843016e.jpg) 
+
+<br><br>Register:
+![Register](https://user-images.githubusercontent.com/63460855/158864054-c9dea5fb-41d4-4cce-b56b-b42320cb6c19.jpg)
+
+### Menubar:
+Without Login:
+
+![without login](https://user-images.githubusercontent.com/63460855/158864597-66bcdbb8-26b6-4fa8-9f2d-5a692260777f.jpg)
+
+<br><br>User Login:
+![User Login](https://user-images.githubusercontent.com/63460855/158864866-69b6d35b-2bfd-4dae-9ca7-bca92a798226.jpg)
+
+<br><br>Admin Login:
+![Admin Login](https://user-images.githubusercontent.com/63460855/158865060-0093e09f-795e-4298-bb7d-5870a3d6987e.jpg)
+
