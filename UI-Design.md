@@ -16,3 +16,7 @@ Without Login:
 <br><br>Admin Login:
 ![Admin Login](https://user-images.githubusercontent.com/63460855/158865060-0093e09f-795e-4298-bb7d-5870a3d6987e.jpg)
 
+### Confirm Order:
+![Confirm Order (2)](https://user-images.githubusercontent.com/63460855/158870109-4e9ceaf7-2bfa-4ff5-a2ec-dd3b78fcec60.jpg)
+
+
