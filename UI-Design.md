@@ -16,7 +16,16 @@ Without Login:
 <br><br>Admin Login:
 ![Admin Login](https://user-images.githubusercontent.com/63460855/158865060-0093e09f-795e-4298-bb7d-5870a3d6987e.jpg)
 
+### Tours:
+![Tours (UI)](https://user-images.githubusercontent.com/97230931/159129402-ea79ae8e-418d-42d2-8016-4b21abac6341.jpeg)
+
 ### Confirm Order:
 ![Confirm Order (2)](https://user-images.githubusercontent.com/63460855/158870109-4e9ceaf7-2bfa-4ff5-a2ec-dd3b78fcec60.jpg)
+
+### Add New Services:
+![add new services(UI)](https://user-images.githubusercontent.com/97230931/159129439-52a3160c-dbd3-4066-bef4-8165992ba9e3.jpg)
+
+
+
 
 
