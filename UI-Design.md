@@ -25,5 +25,12 @@ Without Login:
 ### Add New Services:
 ![add new services(UI)](https://user-images.githubusercontent.com/97230931/159129439-52a3160c-dbd3-4066-bef4-8165992ba9e3.jpg)  
 
+### Search:  
+![Search](https://user-images.githubusercontent.com/100768951/159156167-32f905ec-9684-43b0-8b9f-087bde06587e.jpg)  
+
+### Manage All Orders:  
+![Manage All Orders](https://user-images.githubusercontent.com/100768951/159156190-dfba2c08-57f9-4601-8f60-c2705eb92252.jpg) 
+  
+
 
 
