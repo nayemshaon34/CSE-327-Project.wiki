@@ -246,14 +246,13 @@ I want to search available packages, hotel, tourist spot & their prices so that,
 
 
 9. **As a tourism authority**,
-I want to provide updates on packages, hotel lists, traveling places so that, travelers can get information
-about updates.
+I want to provide updates on packages by deleting or approving.
 #### Confirmation
-* Tourism authority will update their available packages and hotel list.
-* Tourism authority will update their prices & traveling spot.
-* Tourism authority will have all the records of travelers & their stuff.
-* When authority keep the site's content updated, visitors will feel that site is more trustable.
-* Tourism authority have to keep update their website's security.
+* Tourism authority can delete or approve the order.
+* Tourism authority will retrieve new order from the database.
+* Tourism authority can display the orders in an effectively clear graphical way.
+* Authority will update default options for a given packages.
+* They will add a new packages or delete from the inventory.
 
 
 ### 3.2 Non Functional Requirements
