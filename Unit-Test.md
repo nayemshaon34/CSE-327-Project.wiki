@@ -18,57 +18,17 @@ Usage:
 *	Test folder start with components/button
 *	Test name must start with  __test__ .
 *	From terminal run command npm test.
-Testing these methods:
-button.test.js
-import React from "react";
-import reactDom from "react-dom";
-import Button from "./../button";
+## Testing these methods:
+* button.test.js
 
-import { getAllByTestId, render } from '@testing-library/react';
-//import "jest-dom/extend-expect";
-import "@testing-library/jest-dom/extend-expect";
-import renderer from "react-test-renderer";
-
-it("renders without crashing", () => {
-    const div = document.createElement("div");
-    ReactDOM.render(<Button></Button>, div)
-})
-
-it("renders button correctly", () => {
-    const { getByTestId } = render(<Button label="click me please"></Button>)
-    expect(getAllByTestId('button')).toHaveTextContent("click me please");
-})
-
-it("matches snapshot", () => {
-    const tree = renderer.create(<Button label="save"></Button>).toJSON();
-    expect(tree).toMatchInlineSnapshot();
-})
-button.js
-import React from 'react';
-import reactDom from "react-dom";
-import './button.css';
-function Button({ label }) {
-    return <div data-testid="button" className="button-style">{label}</div>
-}
-
-export default Button;
-app.button.js
-import { render, screen } from '@testing-library/react';
-import React from 'react';
-import ReactDOM from 'react-dom';
-import App from './App';
-
-it('renders without crashing', () => {
-  const div = document.createElement('div');
-  ReactDOM.render(<App />, div);
-  ReactDOM.unmountComponentAtNode(div);
-})
-
-test('renders learn react link', () => {
-  render(<App />);
-  const linkElement = screen.getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
-})
+![1](https://user-images.githubusercontent.com/97230931/164040453-3923e8b9-3e2d-4bb5-9d24-a71ee86e9d1a.png)
 
 
+* button.js
 
+![2](https://user-images.githubusercontent.com/97230931/164040532-ab7a29c8-04ce-4c24-8f16-086b3fdc46cd.png)
+
+
+* app.button.js
+
+![UI pic 3](https://user-images.githubusercontent.com/97230931/164040580-1ed6742f-97f8-46d3-8084-9a2bd5be93f0.png)
