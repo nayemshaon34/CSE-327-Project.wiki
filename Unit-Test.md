@@ -19,16 +19,16 @@ Usage:
 *	Test name must start with  __test__ .
 *	From terminal run command npm test.
 ## Testing these methods:
-* button.test.js
+#### button.test.js
 
 ![1](https://user-images.githubusercontent.com/97230931/164040453-3923e8b9-3e2d-4bb5-9d24-a71ee86e9d1a.png)
 
 
-* button.js
+#### button.js
 
 ![2](https://user-images.githubusercontent.com/97230931/164040532-ab7a29c8-04ce-4c24-8f16-086b3fdc46cd.png)
 
 
-* app.button.js
+#### app.button.js
 
 ![UI pic 3](https://user-images.githubusercontent.com/97230931/164040580-1ed6742f-97f8-46d3-8084-9a2bd5be93f0.png)
